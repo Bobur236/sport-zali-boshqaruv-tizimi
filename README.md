@@ -24,7 +24,7 @@ Ilova to'liq brauzerda ishlaydi. Ro'yxatdan o'tish yoki server talab qilinmaydi:
 | Abonementlar | START, STANDART, PREMIUM va ELITE tariflari; abonement sotish, chegirma, to'lovni avtomatik qayd etish, muddatni kuzatish |
 | Trenerlar | Trener kartalari, mutaxassislik, tajriba, reyting, mijozlar soni va haftalik bandlik |
 | Mashg'ulotlar | Haftalik jadval, kun bo'yicha ko'rinish, trener filtri, guruh sig'imi va davomatni belgilash |
-| To'lovlar | Kassa operatsiyalari, to'lov usullari, qidiruv, filtrlar, CSV eksport va kvitansiya |
+| To'lovlar | Kassa operatsiyalari, to'lov usullari, qidiruv, filtrlar, CSV eksport, kvitansiya va chop etish |
 | Hisobotlar | 12 oylik tushum dinamikasi, tariflar taqsimoti, trenerlar bandligi, oylik yakunlar va eksport |
 | Sozlamalar | Zal ma'lumotlari, yorug'/qorong'u mavzu, JSON zaxira nusxasi, import va demo ma'lumotlarni tiklash |
 
