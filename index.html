@@ -2362,8 +2362,8 @@ function printReceipt(paymentId) {
 </div>
 </body></html>`);
   w.document.close();
-  w.focus();
-  w.print();
+  // Ba'zi brauzerlar hujjat tayyor bo'lishidan oldin print() ni bloklaydi
+  setTimeout(() => { w.focus(); w.print(); }, 250);
 }
 
 /* --- Mijoz kartasi --- */
