@@ -1,0 +1,34 @@
+# Operatsion tizim fayllari
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Muhit va maxfiy ma'lumotlar
+.env
+.env.*
+*.key
+*.pem
+token.txt
+
+# Tahrirlagichlar
+.vscode/
+.idea/
+*.swp
+*~
+
+# Vaqtinchalik fayllar
+tmp/
+temp/
+*.log
+.cache/
+
+# Word va PDF vaqtinchalik fayllari
+~$*.docx
+~$*.doc
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
