@@ -78,6 +78,7 @@ Brauzerda `http://localhost:8080` manzilini oching. `index.html` faylini to'g'ri
 │   ├── architecture.png         # arxitektura sxemasi
 │   ├── mlops.png                # MLOps quvuri sxemasi
 │   └── screenshots/             # ilova va GitHub skrinshotlari
+├── hisobotlar/                  # 7 ta laboratoriya hisobi (.docx)
 ├── scripts/
 │   └── check_site.py            # CI tekshiruv skripti
 └── .github/
@@ -94,6 +95,20 @@ Brauzerda `http://localhost:8080` manzilini oching. `index.html` faylini to'g'ri
 - [COCOMO bahosi](docs/COCOMO.md)
 - [MLOps rejasi](docs/MLOPS_REJA.md)
 - [Himoya uchun savol-javoblar](docs/DEFENSE_QA.md)
+
+## Laboratoriya hisobotlari
+
+Har bir hisobot A4 formatda, Times New Roman 14 shrifti, 1,5 satr oralig'i, chapdan 2 sm va o'ngdan 3 sm chekinish bilan tayyorlangan. Kod fragmentlari Consolas shriftida, rasmlar va jadvallar bilan birga keltirilgan. Har bir hisobot oxirida GitHub havolalari mavjud.
+
+| № | Mavzu | Bet | Fayl |
+|---|---|---:|---|
+| L1 | Loyiha xartiyasi, GitHub repozitoriysi | 14 | [L1_Loyiha_xartiyasi_va_GitHub.docx](hisobotlar/L1_Loyiha_xartiyasi_va_GitHub.docx) |
+| L2 | User story va Planning Poker | 14 | [L2_User_story_va_Planning_Poker.docx](hisobotlar/L2_User_story_va_Planning_Poker.docx) |
+| L3 | Sprint, backlog, branch va PR | 13 | [L3_Sprint_backlog_va_Pull_Request.docx](hisobotlar/L3_Sprint_backlog_va_Pull_Request.docx) |
+| L4 | Gantt diagrammasi va risk registri | 13 | [L4_Gantt_va_Risk_registri.docx](hisobotlar/L4_Gantt_va_Risk_registri.docx) |
+| L5 | Code review va CI pipeline | 14 | [L5_Code_review_va_CI.docx](hisobotlar/L5_Code_review_va_CI.docx) |
+| L6 | Sprint retrospektivi va burndown | 13 | [L6_Sprint_retrospektiv_va_Burndown.docx](hisobotlar/L6_Sprint_retrospektiv_va_Burndown.docx) |
+| L7 | COCOMO, MLOps va yakuniy himoya | 14 | [L7_COCOMO_MLOps_va_yakuniy_himoya.docx](hisobotlar/L7_COCOMO_MLOps_va_yakuniy_himoya.docx) |
 
 ## Muallif
 
