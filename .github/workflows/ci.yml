@@ -1,0 +1,40 @@
+name: FitZone CI
+
+on:
+  push:
+    branches: [main, 'feature/**']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Saytni tekshirish
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repozitoriyni olish
+        uses: actions/checkout@v4
+
+      - name: Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: HTML, JS va tarkibni tekshirish
+        run: python3 scripts/check_site.py
+
+      - name: Hujjat havolalarini tekshirish
+        run: |
+          test -f README.md
+          test -f TEXNIK_TOPSHIRIQ.md
+          test -f docs/USER_STORIES.md
+          test -f docs/RISK_REGISTER.md
+          echo "Asosiy hujjatlar joyida."
